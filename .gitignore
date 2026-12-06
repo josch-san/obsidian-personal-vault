@@ -1,0 +1,13 @@
+# Obsidian workspace & layout (prevents constant merge conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+
+# Obsidian internal trash
+.trash/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
